@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "notifications": [
     {
       "id": "t-inbox-dash",
@@ -18,7 +18,7 @@
       "id": "t-inbox-hijri-now",
       "revision": 1,
       "title": "[تجربة] إشعار هجري في الشهر الحالي",
-      "summary": "ملخص معدل دون رفع الإصدار",
+      "summary": "ملخص الإشعار الهجري",
       "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
       "fire": {
         "hijri": {
@@ -107,6 +107,60 @@
         }
       },
       "expireAfterDays": 60
+    },
+    {
+      "id": "t-inbox-valid",
+      "revision": 1,
+      "title": "[تجربة] إشعار صالح",
+      "summary": "ملخص الإشعار الصالح",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-27",
+        "time": "08:00"
+      },
+      "expireAfterDays": 30
+    },
+    {
+      "id": "t-inbox-bad-nosummary",
+      "revision": 1,
+      "title": "[تجربة] بلا ملخص",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-27",
+        "time": "08:00"
+      },
+      "expireAfterDays": 30
+    },
+    {
+      "id": "t-inbox-bad-both",
+      "revision": 1,
+      "title": "[تجربة] تاريخان",
+      "summary": "تاريخان معًا",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-27",
+        "time": "08:00",
+        "hijri": {
+          "year": 1448,
+          "month": 6,
+          "day": 10
+        }
+      },
+      "expireAfterDays": 30
+    },
+    {
+      "id": "t-inbox-bad-noyear",
+      "revision": 1,
+      "title": "[تجربة] هجري بلا سنة",
+      "summary": "بلا سنة",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "hijri": {
+          "month": 6,
+          "day": 10
+        }
+      },
+      "expireAfterDays": 30
     },
     {
       "id": "soon-4.3.0-main-account",
