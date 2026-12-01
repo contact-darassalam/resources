@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "notifications": [
     {
       "id": "t-f-dash",
@@ -9,6 +9,18 @@
       "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nسطر ثانٍ من النص.",
       "fire": {
         "date": "2026-11-29",
+        "time": "08:00"
+      },
+      "displayOnDashboard": true
+    },
+    {
+      "id": "t-f-dash2",
+      "revision": 1,
+      "title": "[تجربة] إشعار ثانٍ في الرئيسية",
+      "summary": "ملخص إشعار الرئيسية الثاني",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nسطر ثانٍ من النص.",
+      "fire": {
+        "date": "2026-11-28",
         "time": "08:00"
       },
       "displayOnDashboard": true
