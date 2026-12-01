@@ -1,6 +1,125 @@
 {
-  "version": 32,
+  "version": 33,
   "notifications": [
+    {
+      "id": "t-inbox-dash",
+      "revision": 1,
+      "title": "[تجربة] إشعار في الرئيسية",
+      "summary": "ملخص إشعار الرئيسية",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-29",
+        "time": "08:00"
+      },
+      "expireAfterDays": 30,
+      "displayOnDashboard": true
+    },
+    {
+      "id": "t-inbox-list",
+      "revision": 1,
+      "title": "[تجربة] إشعار في القائمة",
+      "summary": "ملخص إشعار القائمة",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-30",
+        "time": "08:00"
+      },
+      "expireAfterDays": 30
+    },
+    {
+      "id": "t-inbox-hijri-now",
+      "revision": 1,
+      "title": "[تجربة] إشعار هجري في الشهر الحالي",
+      "summary": "ملخص الإشعار الهجري",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "hijri": {
+          "year": 1448,
+          "month": 6,
+          "day": 5
+        }
+      },
+      "expireAfterDays": 30
+    },
+    {
+      "id": "t-inbox-future-greg",
+      "revision": 1,
+      "title": "[تجربة] إشعار ميلادي قادم",
+      "summary": "لا يظهر قبل موعده",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-12-20",
+        "time": "08:00"
+      }
+    },
+    {
+      "id": "t-inbox-future-hijri",
+      "revision": 1,
+      "title": "[تجربة] إشعار هجري قادم",
+      "summary": "لا يظهر قبل موعده",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "hijri": {
+          "year": 1448,
+          "month": 7,
+          "day": 10
+        }
+      }
+    },
+    {
+      "id": "t-inbox-expired",
+      "revision": 1,
+      "title": "[تجربة] إشعار منتهٍ",
+      "summary": "انتهت مدته",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-20",
+        "time": "08:00"
+      },
+      "expireAfterDays": 3
+    },
+    {
+      "id": "t-inbox-minver",
+      "revision": 1,
+      "title": "[تجربة] إشعار لإصدار أحدث",
+      "summary": "لا يظهر في هذا الإصدار",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "date": "2026-11-28",
+        "time": "08:00"
+      },
+      "minAppVersion": "9.0.0"
+    },
+    {
+      "id": "t-inbox-hijri-a",
+      "revision": 1,
+      "title": "[تجربة] إشعار هجري أ",
+      "summary": "شهر غير مؤكد أ",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "hijri": {
+          "year": 1448,
+          "month": 5,
+          "day": 5
+        }
+      },
+      "expireAfterDays": 60
+    },
+    {
+      "id": "t-inbox-hijri-b",
+      "revision": 1,
+      "title": "[تجربة] إشعار هجري ب",
+      "summary": "شهر غير مؤكد ب",
+      "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
+      "fire": {
+        "hijri": {
+          "year": 1448,
+          "month": 5,
+          "day": 12
+        }
+      },
+      "expireAfterDays": 60
+    },
     {
       "id": "soon-4.3.0-main-account",
       "revision": 1,
