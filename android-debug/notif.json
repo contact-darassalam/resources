@@ -1,5 +1,5 @@
 {
-  "version": 35,
+  "version": 36,
   "notifications": [
     {
       "id": "t-inbox-dash",
@@ -112,7 +112,6 @@
       "id": "t-inbox-valid",
       "revision": 1,
       "title": "[تجربة] إشعار صالح",
-      "summary": "ملخص الإشعار الصالح",
       "body": "نص تجريبي لاختبار صندوق الإشعارات.\n\nفقرة ثانية.",
       "fire": {
         "date": "2026-11-27",
