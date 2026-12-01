@@ -1,5 +1,5 @@
 ﻿{
-    "fileVersion": 71,
+    "fileVersion": 72,
     "minSupportedVersion": "4.0.0",
     "latestAppVersion": "4.2.0",
     "updateNotificationsEnabled": true,
@@ -36,7 +36,7 @@
             "enabled": true
         },
         "hifz": {
-            "enabled": true
+            "enabled": false
         },
         "reading": {
             "enabled": true
