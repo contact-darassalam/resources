@@ -1,5 +1,5 @@
 {
-    "fileVersion": 5,
+    "fileVersion": 6,
     "minSupportedVersion": "4.3.0",
     "latestAppVersion": "4.3.0",
     "updateNotificationsEnabled": true,
@@ -20,7 +20,7 @@
         "maxJoinedChallenges": 10
     },
     "accounts": {
-        "maxSecondary": 10
+        "maxSecondary": 50
     },
     "audio": {
         "primaryBaseUrl": "https://everyayah.com/data/",
