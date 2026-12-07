@@ -1,6 +1,19 @@
 {
-  "version": 39,
+  "version": 40,
   "notifications": [
+    {
+      "id": "new-5.0.0-iphone",
+      "revision": 1,
+      "title": "دار السلام على iPhone",
+      "summary": "أخبر أهلك وأصدقاءك من مستخدمي iPhone",
+      "body": "السلام عليكم ورحمة الله وبركاته،\n\nتطبيق دار السلام متوفر الآن على iPhone، مجانًا وبدون إعلانات، بكل ما تعرفه على Android: الحفظ والمراجعة والتسميع والمسابقات.\n\nإن كان في أهلك أو أصدقائك أو زملائك من يستعمل iPhone، فأرسل إليه هذا الرابط:\n\ndarassalam.net/app\n\nالرابط يفتح متجر الهاتف مباشرة: App Store على iPhone، و Google Play على Android.",
+      "fire": {
+        "date": "2026-12-08",
+        "time": "08:00"
+      },
+      "expireAfterDays": 14,
+      "displayOnDashboard": false
+    },
     {
       "id": "new-4.0.0-tasmii",
       "revision": 1,
