@@ -1,5 +1,5 @@
 ﻿{
-    "fileVersion": 75,
+    "fileVersion": 76,
     "minSupportedVersion": "4.0.0",
     "latestAppVersion": "4.3.0",
     "updateNotificationsEnabled": true,
@@ -31,7 +31,7 @@
     },
     "liveSessions": {
         "enabled": true,
-        "heartbeatSeconds": 60,
+        "heartbeatSeconds": 600,
         "recitation": {
             "enabled": true
         },
