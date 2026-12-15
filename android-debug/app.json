@@ -1,7 +1,7 @@
 ﻿{
-    "fileVersion": 76,
+    "fileVersion": 77,
     "minSupportedVersion": "4.0.0",
-    "latestAppVersion": "4.3.0",
+    "latestAppVersion": "5.0.0",
     "updateNotificationsEnabled": true,
     "changelog": {
         "enabled": true,
@@ -56,6 +56,9 @@
         "secondChance": false,
         "secondChanceWords": 10,
         "flagReviewSureDistance": 0.9,
+        "learnMode": {
+            "enabled": true
+        },
         "tajweedRemarks": {
             "enabled": false,
             "length": true,
