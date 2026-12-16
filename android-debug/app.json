@@ -22,6 +22,12 @@
     "accounts": {
         "maxSecondary": 50
     },
+    "reader": {
+        "tajweedColours": {
+            "hafs": "tajweed-hafs-2.txt",
+            "warsh": "tajweed-warsh-2.txt"
+        }
+    },
     "audio": {
         "primaryBaseUrl": "https://everyayah.com/data/",
         "fallbackBaseUrl": "https://cdn.islamic.network/quran/audio/",
@@ -56,9 +62,6 @@
         "secondChance": false,
         "secondChanceWords": 10,
         "flagReviewSureDistance": 0.9,
-        "learnMode": {
-            "enabled": true
-        },
         "tajweedRemarks": {
             "enabled": false,
             "length": true,
