@@ -1,6 +1,19 @@
 {
-  "version": 18,
+  "version": 19,
   "notifications": [
+    {
+      "id": "debug-f205-links",
+      "revision": 1,
+      "title": "تجربة الروابط",
+      "summary": "إشعار تجريبي للنسخة التجريبية فقط",
+      "body": "إشعار تجريبي: الروابط المكتوبة في النص تُفتح بلمسة.\n\nرابط التطبيق:\n\ndarassalam.net/app\n\nوصفحتنا على إنستغرام: instagram.com/darassalam.app، تابعونا.",
+      "fire": {
+        "date": "2026-12-18",
+        "time": "08:00"
+      },
+      "expireAfterDays": 14,
+      "displayOnDashboard": false
+    },
     {
       "id": "hijri-1448-07-01-rajab",
       "revision": 1,
