@@ -1,6 +1,20 @@
 {
-  "version": 24,
+  "version": 25,
   "notifications": [
+    {
+      "id": "instagram-page-2026-12",
+      "revision": 1,
+      "title": "صفحتنا على إنستغرام",
+      "summary": "تابع جديد تطبيق دار السلام",
+      "body": "السلام عليكم ورحمة الله وبركاته\n\nلتطبيق دار السلام الآن صفحة رسمية على إنستغرام، ننشر فيها جديد التطبيق وشروحات لميزاته.\n\nللمتابعة، المس الرابط:\ninstagram.com/darassalam.app\n\nوتجد الصفحة أيضًا في «عن التطبيق».",
+      "fire": {
+        "date": "2026-12-19",
+        "time": "08:00"
+      },
+      "expireAfterDays": 120,
+      "displayOnDashboard": true,
+      "minAppVersion": "5.1.0"
+    },
     {
       "id": "new-5.0.0-iphone",
       "revision": 1,
