@@ -1,7 +1,7 @@
 ﻿{
-    "fileVersion": 79,
+    "fileVersion": 80,
     "minSupportedVersion": "4.0.0",
-    "latestAppVersion": "5.0.1",
+    "latestAppVersion": "5.1.0",
     "updateNotificationsEnabled": true,
     "changelog": {
         "enabled": true,
@@ -24,9 +24,14 @@
     },
     "reader": {
         "tajweedColours": {
+            "enabled": false,
             "hafs": "tajweed-hafs-2.txt",
             "warsh": "tajweed-warsh-2.txt"
         }
+    },
+    "links": {
+        "instagramUrl": "https://www.instagram.com/darassalam.app/",
+        "shareUrl": "https://darassalam.net/app"
     },
     "audio": {
         "primaryBaseUrl": "https://everyayah.com/data/",
@@ -61,7 +66,10 @@
         "paceEnterSeconds": 3.5,
         "secondChance": false,
         "secondChanceWords": 10,
+        "flagReviewSeconds": 5,
         "flagReviewSureDistance": 0.9,
+        "silencePauseSeconds": 30,
+        "surpriseTasmii": true,
         "tajweedRemarks": {
             "enabled": false,
             "length": true,
