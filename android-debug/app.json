@@ -29,6 +29,11 @@
             "warsh": "tajweed-warsh-2.txt"
         }
     },
+    "review": {
+        "nativePrompt": {
+            "enabled": true
+        }
+    },
     "links": {
         "instagramUrl": "https://www.instagram.com/darassalam.app/",
         "shareUrl": "https://darassalam.net/app"
