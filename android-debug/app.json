@@ -84,6 +84,14 @@
             "shadda": true,
             "emphatic": true,
             "other": false
+        },
+        "qalun": {
+            "enabled": false
+        }
+    },
+    "narrations": {
+        "qalun": {
+            "enabled": true
         }
     }
 }
