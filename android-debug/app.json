@@ -24,9 +24,9 @@
     },
     "reader": {
         "tajweedColours": {
-            "enabled": false,
-            "hafs": "tajweed-hafs-2.txt",
-            "warsh": "tajweed-warsh-2.txt"
+            "enabled": true,
+            "hafs": "tajweed-hafs-4.txt",
+            "warsh": "tajweed-warsh-5.txt"
         }
     },
     "review": {
