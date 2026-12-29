@@ -1,0 +1,56 @@
+{
+  "campaignId": "tasmi_quality_2027",
+  "title": "رأيك في التسميع",
+  "description": "اختر ما يوافق تجربتك، فرأيك يعيننا على تحسين التسميع.",
+  "groups": [
+    {
+      "id": "usage",
+      "title": "كم مرة تستعمل التسميع؟",
+      "min": 1,
+      "max": 1,
+      "options": [
+        {
+          "id": "daily",
+          "title": "كل يوم تقريبًا"
+        },
+        {
+          "id": "several_weekly",
+          "title": "عدة مرات في الأسبوع"
+        },
+        {
+          "id": "weekly",
+          "title": "مرة في الأسبوع"
+        },
+        {
+          "id": "rarely",
+          "title": "نادرًا"
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "ما رأيك في دقّة التسميع؟",
+      "min": 1,
+      "max": 3,
+      "options": [
+        {
+          "id": "accurate",
+          "title": "دقيق، أعتمد عليه في مراجعتي"
+        },
+        {
+          "id": "good_some_errors",
+          "title": "جيد، لكنه يخطئ أحيانًا"
+        },
+        {
+          "id": "false_alerts",
+          "title": "ينبّهني كثيرًا على أخطاء لم أقع فيها"
+        },
+        {
+          "id": "missed_mistakes",
+          "title": "لا ينتبه لبعض أخطائي"
+        }
+      ]
+    }
+  ],
+  "thankYouMessage": "شكرًا لك، وصلنا رأيك."
+}

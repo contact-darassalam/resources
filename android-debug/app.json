@@ -10,6 +10,9 @@
     "vote": {
         "enabled": false
     },
+    "poll": {
+        "enabled": true
+    },
     "helperContent": {
         "enabled": true
     },
